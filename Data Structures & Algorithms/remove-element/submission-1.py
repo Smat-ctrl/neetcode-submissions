@@ -1,0 +1,12 @@
+class Solution:
+    def removeElement(self, nums: List[int], val: int) -> int:
+        temp = []
+        k = 0
+        for i in range(len(nums)):
+            if nums[i] == val:
+                nums[i] = -math.inf
+            else:
+                k+=1
+        nums.sort(reverse=True)
+        return k
+
